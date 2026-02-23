@@ -1,0 +1,305 @@
+.ai-bericht-root {
+  padding: 6px 4px;
+  min-width: 460px;
+  border-radius: 12px;
+}
+
+.ai-bericht-title {
+  font-weight: 700;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.ai-bericht-subtitle {
+  color: #b7bcc5;
+  font-size: 11px;
+  margin-bottom: 8px;
+}
+
+.ai-bericht-entry {
+  min-width: 440px;
+  padding: 10px 12px;
+  border-radius: 10px;
+}
+
+.ai-bericht-root.ai-bericht-theme-dark {
+  background-color: rgba(24, 25, 28, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-title {
+  color: #f3f4f6;
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-subtitle {
+  color: #b8bec8;
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-entry {
+  color: #f3f4f6;
+  background-color: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-btn-primary {
+  background-color: #2b2c2d;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.20);
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-btn-primary:hover {
+  background-color: #454748;
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-btn-primary:active {
+  background-color: #121313;
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-btn-ghost {
+  background-color: #2b2c2d;
+  color: #ffffff;
+  border: 1px solid #555755;
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-btn-ghost:hover {
+  color: #ffffff;
+  background-color: #454748;
+}
+
+.ai-bericht-root.ai-bericht-theme-dark .ai-bericht-status {
+  color: #b8bec8;
+}
+
+.ai-bericht-root.ai-bericht-theme-light {
+  background-color: rgba(255, 255, 255, 0.96);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-title {
+  color: #111827;
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-subtitle {
+  color: #5f6570;
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-entry {
+  color: #111827;
+  background-color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-btn-primary {
+  background-color: #111111;
+  color: #ffffff;
+  border: 1px solid rgba(0, 0, 0, 0.24);
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-btn-primary:hover {
+  background-color: #2a2a2a;
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-btn-primary:active {
+  background-color: #000000;
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-btn-ghost {
+  background-color: #ffffff;
+  color: #111111;
+  border: 1px solid #b9bcc4;
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-btn-ghost:hover {
+  color: #111111;
+  background-color: #eceff3;
+}
+
+.ai-bericht-root.ai-bericht-theme-light .ai-bericht-status {
+  color: #555755;
+}
+
+.ai-bericht-row {
+  margin-top: 10px;
+  spacing: 8px;
+}
+
+.ai-bericht-row-small {
+  margin-top: 8px;
+  spacing: 8px;
+}
+
+.ai-bericht-btn {
+  border-radius: 10px;
+  padding: 8px 10px;
+  font-weight: 600;
+  transition: background-color 0.18s ease, transform 0.14s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  transform: translateY(0);
+  box-shadow: 0 0 0 rgba(0, 0, 0, 0);
+}
+
+.ai-bericht-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.ai-bericht-btn:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+.ai-bericht-btn-accent {
+  background-color: #1768d1;
+  color: white;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.ai-bericht-btn-accent:hover {
+  background-color: #2a7be3;
+}
+
+.ai-bericht-btn-accent:active {
+  background-color: #0f4ea3;
+}
+
+.ai-bericht-btn-ghost {
+  padding: 5px 8px;
+}
+
+.ai-bericht-status-row {
+  margin-top: 8px;
+  spacing: 8px;
+}
+
+.ai-bericht-status {
+  color: #555755;
+  font-weight: 600;
+}
+
+.ai-bericht-status-busy {
+  color: #6ba8ff;
+}
+
+.ai-bericht-thinking-indicator {
+  width: 18px;
+  height: 18px;
+  min-width: 18px;
+  min-height: 18px;
+  icon-size: 16px;
+  color: #6ba8ff;
+}
+
+.ai-bericht-output {
+  max-width: 460px;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.ai-bericht-output.ai-bericht-theme-dark {
+  color: #f3f4f6;
+  background-color: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ai-bericht-output.ai-bericht-theme-light {
+  color: #111827;
+  background-color: rgba(0, 0, 0, 0.035);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.ai-bericht-history {
+  margin-top: 4px;
+  min-width: 460px;
+  max-width: 460px;
+}
+
+.ai-bericht-history-title {
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.ai-bericht-history.ai-bericht-theme-dark .ai-bericht-history-title {
+  color: #f3f4f6;
+}
+
+.ai-bericht-history.ai-bericht-theme-light .ai-bericht-history-title {
+  color: #111827;
+}
+
+.ai-bericht-history-row {
+  spacing: 8px;
+  padding: 6px 8px;
+  margin-bottom: 4px;
+  border-radius: 8px;
+  max-width: 460px;
+}
+
+.ai-bericht-history.ai-bericht-theme-dark .ai-bericht-history-row {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.ai-bericht-history.ai-bericht-theme-light .ai-bericht-history-row {
+  background-color: rgba(0, 0, 0, 0.03);
+}
+
+.ai-bericht-history-text {
+  max-width: 390px;
+}
+
+.ai-bericht-history.ai-bericht-theme-dark .ai-bericht-history-text {
+  color: #cbd1db;
+}
+
+.ai-bericht-history.ai-bericht-theme-light .ai-bericht-history-text {
+  color: #555755;
+}
+
+.ai-bericht-history-copy {
+  padding: 4px;
+  border-radius: 8px;
+  transition: background-color 0.18s ease, transform 0.14s ease, box-shadow 0.18s ease;
+  transform: translateY(0);
+}
+
+.ai-bericht-history.ai-bericht-theme-dark .ai-bericht-history-copy {
+  color: #f3f4f6;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.ai-bericht-history.ai-bericht-theme-light .ai-bericht-history-copy {
+  color: #111111;
+  border: 1px solid #b9bcc4;
+}
+
+.ai-bericht-history.ai-bericht-theme-dark .ai-bericht-history-copy:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.ai-bericht-history.ai-bericht-theme-light .ai-bericht-history-copy:hover {
+  background-color: #e5e7eb;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+}
+
+.ai-bericht-history-copy:active {
+  transform: translateY(1px) scale(0.98);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.12);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ai-bericht-btn,
+  .ai-bericht-history-copy {
+    transition: background-color 0.01ms linear, border-color 0.01ms linear;
+    transform: none;
+    box-shadow: none;
+  }
+
+  .ai-bericht-btn:hover,
+  .ai-bericht-btn:active,
+  .ai-bericht-history-copy:hover,
+  .ai-bericht-history-copy:active {
+    transform: none;
+    box-shadow: none;
+  }
+}

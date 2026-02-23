@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ai-bericht" path="/org/gnome/shell/extensions/ai-bericht/">
+    <key name="api-key" type="s">
+      <default>''</default>
+      <summary>OpenAI API key</summary>
+      <description>Bearer token used for OpenAI Responses API requests.</description>
+    </key>
+    <key name="model" type="s">
+      <default>'gpt-5.2-mini'</default>
+      <summary>OpenAI model</summary>
+      <description>Model name used for text-only responses.</description>
+    </key>
+  </schema>
+</schemalist>
